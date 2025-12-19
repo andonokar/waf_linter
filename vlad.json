@@ -1,0 +1,992 @@
+[
+  {
+    "name": "sf:cad_stats_cardinal_hourly_combined",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_cardinal_hourly_combined",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_ssp_daily_combined",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_ssp_daily_combined",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_ssp_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_ssp_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:mg_pop_ad_pregotchas_raw",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:mg_pop_ad_pregotchas_raw",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_platforms_network_intra_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_platforms_network_intra_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_brands_adomains_silver",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_brands_adomains_silver",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:vanaheim_analytic_logs",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:vanaheim_analytic_logs",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_creatives",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_creatives",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_adomain_intra_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_adomain_intra_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_creative_collection",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_creative_collection",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_performance_stats_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_performance_stats_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_fsp_mlp",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_fsp_mlp",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_intra_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_intra_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_cardinal_daily_combined",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_cardinal_daily_combined",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_ssp_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_ssp_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_entries_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_entries_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_organization_unique_host",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_organization_unique_host",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_platforms_network_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_platforms_network_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_domain_catalog_load_v1",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_domain_catalog_load_v1",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_cc_br",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_cc_br",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_threats_gotcha",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_threats_gotcha",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_adomains_seen",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_adomains_seen",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_haruspex_raw",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_haruspex_raw",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_adomain_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_adomain_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "mock",
+    "type": "sync",
+    "description": "Flow extracted from wscript: mock",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_library_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_library_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_mysql_brands",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_mysql_brands",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_platforms_network_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_platforms_network_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_threats_elastic",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_threats_elastic",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_cardinal_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_cardinal_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_ad_user_complaint_report",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_ad_user_complaint_report",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:demo_anonymized_violations",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:demo_anonymized_violations",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_logs_elastic_v1",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_logs_elastic_v1",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:full_threat_library_metadata",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:full_threat_library_metadata",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_library_intra_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_library_intra_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_adomains_categories",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_adomains_categories",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_api_creatives",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_api_creatives",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_api_creatives_counter",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_api_creatives_counter",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_fsp_rtt",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_fsp_rtt",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_hourly",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_hourly",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_entries_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_entries_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_violations",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_violations",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_creative_collection_dedup",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_creative_collection_dedup",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_previolations_gold",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_previolations_gold",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_heavy_ads",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_heavy_ads",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_library_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_library_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_domain_catalog_v2",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_domain_catalog_v2",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_cardinal_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_cardinal_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_domain_ctalog_v2_mfa_input",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_domain_ctalog_v2_mfa_input",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_previolations_silver",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_previolations_silver",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_mysql_threat_library_creations",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_mysql_threat_library_creations",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:malv_competitor_traces",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:malv_competitor_traces",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_stats_ssp_hourly_combined",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_stats_ssp_hourly_combined",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_image_collection",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_image_collection",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:cad_events_elastic",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:cad_events_elastic",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:rollup_ad_violations_adomain_daily",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:rollup_ad_violations_adomain_daily",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_domain_catalog_v2_haruspex",
+    "type": "sync",
+    "description": "Flow extracted from wscript: cad_domain_catalog_v2_haruspex",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "sf:aq_scannings",
+    "type": "sync",
+    "description": "Flow extracted from wscript: sf:aq_scannings",
+    "maintainers": [
+      "anderson.lima"
+    ],
+    "authors": [
+      "anderson.lima"
+    ]
+  },
+  {
+    "name": "cad_mlp_scan_direct_download",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:cad_warnings",
+    "type": "run",
+    "description": null,
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": null
+  },
+  {
+    "name": "sf:aq_intent",
+    "type": "run",
+    "description": "\n            Flow is responsible for reading AQ profile configuration settings and\n            compiling a YAML file (AQ Intent).\n            This file gets commited to `cci-script-data` repository via Bitbucket API\n            and later used to generate corresponding script AQ builds.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ],
+    "authors": [
+      "mykyta.kikot@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ]
+  },
+  {
+    "name": "cad_mlp_auto_validation",
+    "type": "run",
+    "description": "\n            The flow is responsible for the automatic attribution/validation of recently created MLP documents.\n            The automatic attribution/validation is based on the text similarity of the MLP landing page html content.\n            It includes a decloaking pipeline to attribute/validate cloaked MLPs.\n        ",
+    "maintainers": [
+      "volodymyr.chuiko@humansecurity.com",
+      "roman.yakovenko@humansecurity.com"
+    ],
+    "authors": [
+      "volodymyr.chuiko@humansecurity.com"
+    ]
+  },
+  {
+    "name": "cad_mlp_pub_prot_tml",
+    "type": "run",
+    "description": "\n            Flow is responsible for reading accepted MLPs and compiling a YAML file.\n            This file gets committed to the `cci-script-data` repository via Bitbucket API\n            and later used to generate corresponding script builds for MLP Publisher Protections.\n        ",
+    "maintainers": [
+      "volodymyr.chuiko@humansecurity.com"
+    ],
+    "authors": [
+      "volodymyr.chuiko@humansecurity.com"
+    ]
+  },
+  {
+    "name": "scaler_snowflake",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "cad_spawn_mlp_tasks_buffered",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:metric:dp.script.event.count",
+    "type": "run",
+    "description": null,
+    "maintainers": [
+      "john.burton@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com"
+    ],
+    "authors": [
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:log_stats",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "mlp_events_raw",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:aq_adqp_notify_duplicates_via_webhook",
+    "type": "run",
+    "description": "\n            Per MALV-2322, we need to make sure we're returning # of webhooks back to MobileFuse\n            similar to amount of the requests they're doing to our ingestion API, regardless of creative uniquness.\n\n            For instance, if they've submitted creative with ID: 123 5 times, it will be scanned only ones, but\n            we expected to send 5 webhooks back to the client.\n\n            2025/02/21 UPD: the logic is now works for all the clients, not only for MobileFuse. This is needed\n            since USPS is going to start to send us potentially big amount of duplicated creatives.\n\n            This is temporary solution until we implement it properly API side...\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "alex.alexandrov@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:threat_not_actioned_alerts",
+    "type": "run",
+    "description": "\n            Flow is responsible for provide alerts in Slack for validation team helps clients identify why they are\n            failing to turn off the creatives.\n            The pipeline is ->\n                fetch last hour cad_violations data for client(only Gotchas)\n                join with threat_pipeline_validation_status on hash id = creative id\n                if we get results, send creatives id in a csv on slack\n        ",
+    "maintainers": [
+      "anderson.lima@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ],
+    "authors": [
+      "anderson.lima@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_psm",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:cad_post_domain_catalog_adurl",
+    "type": "run",
+    "description": "\n            The flow is responsible for sending to the Domain Catalog the\n            adomains for classification (scrapped from PreGotchas).\n            Results of the classification are obtained asynchronously\n            either from Cloudflares R2 and/or Domain Catalog API.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "mykyta.kikot@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_spawn_mlp_tasks_ctc",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "cad_spawn_mlp_tasks_urlscan",
+    "type": "run",
+    "description": "\n            Gather clickthroughs from URLScan Search API and send them through the crawler to discover threats\n            in which our clients are interested, but we don't have inputs.\n\n            URLScan has a huge collection of peer submitted URLs.\n            We can use it as some sort of clickthrough collection for the Crawler.\n            By utilizing the Search API we can narrow down the # of URLs by picking only ones in which we’re interested.\n            \n            See https://humansecurity.atlassian.net/browse/MALV-2380.\n            ",
+    "maintainers": [
+      "roman.yakovenko@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ],
+    "authors": [
+      "roman.yakovenko@humansecurity.com"
+    ]
+  },
+  {
+    "name": "cad_send_blocked_creatives_to_dora",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:aq_adqp_sovrn_resend",
+    "type": "run",
+    "description": "\n            The flow sends Sovrn creatives (we saw in our network, few last days) via ADQP Web Hook.\n            We need to resend these creatives, because Sovrn cache has 1 month TTL, so\n            they caches shall be updated for active creatives only (creatives we see in our network).\n        ",
+    "maintainers": [
+      "alex.alexandrov@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "alex.alexandrov@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_image_collection_skin_detection",
+    "type": "run",
+    "description": "\n            Flow is responsible for incrementally processing Image Collection data through Skin Detection agent.\n            It might help us with identifying images that contain nudity.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com"
+    ],
+    "authors": [
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_rta_dgre",
+    "type": "run",
+    "description": null,
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": null
+  },
+  {
+    "name": "bb_commit_information",
+    "type": "run",
+    "description": "\n            Pipeline automates the ETL of commit data from 'cci-script-data' \n            Bitbucket repository. The primary goal is to aggregate commit \n            information daily for the master branch.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_post_domain_catalog_prebid",
+    "type": "run",
+    "description": "\n            The flow is responsible for sending to the Domain Catalog the\n            adomains for classification (from Collection events). Results\n            of the classification are obtained asynchronously either from\n            Cloudflares R2 and/or Domain Catalog API.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "mykyta.kikot@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:metric:dp.aq.creatives.time_to_webhook",
+    "type": "run",
+    "description": null,
+    "maintainers": [
+      "john.burton@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com"
+    ],
+    "authors": [
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:aq_adqp_resend",
+    "type": "run",
+    "description": "\n            We need to re-scan Platform creatives due to incorrect errored status for majority of scanned creatives, \n            which prevented us from web hooks back to Platform.\n\n            NOTE: Should be run only once! Additional runs should be justified.\n        ",
+    "maintainers": [
+      "oleksii.milovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "oleksii.milovskyi@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_rta",
+    "type": "run",
+    "description": null,
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": null
+  },
+  {
+    "name": "generate_enricher_attribution_rules",
+    "type": "run",
+    "description": "\n            Flow is responsible for fecthing configuration data for enricher from MySQL and uploads it to\n            GCP, and saves/checks hash of the data in Firestore to avoid uploading duplicates.\n        ",
+    "maintainers": [
+      "anderson.lima@humansecurity.com",
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ],
+    "authors": [
+      "anderson.lima@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_post_domain_catalog_mlp",
+    "type": "run",
+    "description": "\n            The flow is responsible for sending to the Domain Catalog the\n            adomains for classification (from MLP logs). Results of the\n            classification are obtained asynchronously either from\n            Cloudflares R2 and/or Domain Catalog API.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ],
+    "authors": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "john.burton@humansecurity.com"
+    ]
+  },
+  {
+    "name": "scaler",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:cad_image_collection_ocr",
+    "type": "run",
+    "description": "\n            Flow is responsible for incrementally processing Image Collection data through OCR agent.\n            The main idea is to be able to sieve through the image data we've collected to identify\n            images that causing issues and timely address them Script side.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com"
+    ],
+    "authors": [
+      "vladyslav.chaikovskyi@humansecurity.com"
+    ]
+  },
+  {
+    "name": "sf:cad_threat_mitigation",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:cad_spawn_mlp_tasks_cps_xandr",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "cad_send_creative_to_adqp",
+    "type": "run",
+    "description": null,
+    "maintainers": null,
+    "authors": null
+  },
+  {
+    "name": "sf:cad_image_collection_clip",
+    "type": "run",
+    "description": "\n            Flow is responsible for incrementally processing Image Collection data through CLIP AI.\n            The main idea is to be able to sieve through the image data we've collected to identify\n            images that causing issues and timely address them Script side.\n        ",
+    "maintainers": [
+      "vladyslav.chaikovskyi@humansecurity.com",
+      "anderson.lima@humansecurity.com"
+    ],
+    "authors": [
+      "anderson.lima@humansecurity.com"
+    ]
+  }
+]

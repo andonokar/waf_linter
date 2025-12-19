@@ -3,9 +3,9 @@ use std::{collections::HashMap, iter::zip};
 use rustpython_parser::ast::{Expr, ExprCall, StmtFunctionDef};
 
 pub struct Flow {
-    env_variable: Option<String>,
-    function_def: StmtFunctionDef,
-    args: HashMap<String, Expr>,
+    pub env_variable: Option<String>,
+    pub function_def: StmtFunctionDef,
+    pub args: HashMap<String, Expr>,
 }
 
 pub fn extract_env_from_configure(function: &StmtFunctionDef, env_vars: &mut Vec<String>) {
