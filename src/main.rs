@@ -21,7 +21,7 @@ fn main() -> Result<(), String> {
         .collect::<Vec<_>>();
 
     let mut env_vars: Vec<String> = vec![];
-    let mut flows: HashMap<String, functions::Flow> = HashMap::new();
+    let mut flows: HashMap<String, functions::FlowType> = HashMap::new();
 
     let extract_tree = |tree: Mod| tree.module()
         .into_iter()
@@ -41,7 +41,10 @@ fn main() -> Result<(), String> {
         _ => return Err("flow not found or does not exists for the specified mode".into()),
     };
 
-    functions::handle_simplified_sql(&mut env_vars, &flow)?;
+    match flow {
+        functions::FlowType::CtxFlow(flow) => functions::handle_simplified_sql(&mut env_vars, &flow)?,
+        functions::FlowType::SqlFlow(flow) => functions::handle_simplified_sql(&mut env_vars, &flow)?,
+    }
     println!("Successfully processed flow: {}", name);
     Ok(())
 }

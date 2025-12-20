@@ -2,6 +2,21 @@ use std::{collections::HashMap, iter::zip};
 
 use rustpython_parser::ast::{Expr, ExprCall, StmtFunctionDef};
 
+pub enum FlowType {
+    CtxFlow(Flow),
+    SqlFlow(Flow),
+}
+
+impl FlowType {
+    pub fn new(flow_type: &str, flow: Flow) -> Self {
+        match flow_type {
+            "ctx_flow" => Self::CtxFlow(flow),
+            "sql_flow" => Self::SqlFlow(flow),
+            _ => panic!("Invalid flow type"),
+        }
+    }
+}
+
 pub struct Flow {
     env_variable: Option<String>,
     function_def: StmtFunctionDef,
@@ -34,7 +49,7 @@ pub fn extract_env_from_configure(function: &StmtFunctionDef, env_vars: &mut Vec
 
 pub fn handle_create_sync_run<'a>(
     function: &'a StmtFunctionDef,
-    flow_map: &'a mut HashMap<String, Flow>,
+    flow_map: &'a mut HashMap<String, FlowType>,
 ) {
     let arg_name = match function.args.args.get(0) {
         Some(arg) => arg.def.arg.as_str(),
@@ -46,7 +61,8 @@ pub fn handle_create_sync_run<'a>(
 
 fn scan_and_register_flows<P>(
     function: &StmtFunctionDef,
-    flow_map: &mut HashMap<String, Flow>,
+    flow_map: &mut HashMap<String, FlowType>,
+    flow_type: &str,
     predicate: P,
 ) where
     P: Fn(&ExprCall) -> bool,
@@ -77,18 +93,18 @@ fn scan_and_register_flows<P>(
         if let Some(name) = name_opt {
             flow_map.insert(
                 name.clone(),
-                Flow {
+                FlowType::new(flow_type, Flow {
                     env_variable: env_opt.cloned(),
                     function_def: function.clone(),
                     args,
-                },
+                }),
             );
         }
     }
 }
 
-fn handle_flow(function: &StmtFunctionDef, flow_map: &mut HashMap<String, Flow>, arg_name: &str) {
-    scan_and_register_flows(function, flow_map, |call| {
+fn handle_flow(function: &StmtFunctionDef, flow_map: &mut HashMap<String, FlowType>, arg_name: &str) {
+    scan_and_register_flows(function, flow_map, "ctx_flow", |call| {
         let is_flow = call
             .func
             .as_attribute_expr()
@@ -104,8 +120,8 @@ fn handle_flow(function: &StmtFunctionDef, flow_map: &mut HashMap<String, Flow>,
     });
 }
 
-fn handle_sql(function: &StmtFunctionDef, flow_map: &mut HashMap<String, Flow>) {
-    scan_and_register_flows(function, flow_map, |call| {
+fn handle_sql(function: &StmtFunctionDef, flow_map: &mut HashMap<String, FlowType>) {
+    scan_and_register_flows(function, flow_map, "sql_flow", |call| {
         matches!(
             &*call.func,
             Expr::Name(name) if name.id.as_str() == "sql"
@@ -163,4 +179,12 @@ fn parse_sql(sql: &str) -> Vec<&str> {
         }
     }
     results
+}
+
+pub fn handle_ctx_flow(vars: &mut Vec<String>, flow: &Flow) -> Result<(), String> {
+    Ok(())
+}
+
+pub fn traverse_source(flow: &Flow) -> Vec<String> {
+    todo!()
 }
